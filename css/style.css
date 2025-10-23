@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(30, 54%, 90%);
+    margin: 0;
+    padding: 1rem;
+}
+
+.card{
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 700px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    height: auto;
+    width: 100%;
+}
+
+.content{
+    padding: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  color: hsl(24, 5%, 18%);
+}
+
+.description {
+  color: hsl(24, 5%, 40%);
+  line-height: 1.6;
+}
+
+.pre-time{
+    padding: 1.2rem;
+    background: hsl(330, 100%, 98%);
+    border-radius: 15px;
+    margin: 1.5rem 0;
+}
+
+.pre-time h3{
+      color: hsl(332, 51%, 32%);
+
+}
+
+h2{
+    color: hsl(332, 51%, 32%);
+}
+
+b{
+    color: black;
+}
+
+ ol,ul{
+    color: hsl(24, 5%, 30%);
+    line-height: 1.6;
+}
+
+.nutrition {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition td {
+  padding: 8px 0;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition td:last-child {
+  font-weight: bold;
+  color: hsl(14, 45%, 36%);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  .card {
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .content {
+    padding: 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .pre-time {
+    font-size: 0.95rem;
+  }
+
+  ul, ol {
+    padding-left: 1rem;
+  }
+
+  .nutrition td {
+    font-size: 0.9rem;
+  }
+}
